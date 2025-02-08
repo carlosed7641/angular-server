@@ -1,0 +1,7 @@
+<div class="grid grid-cols-5 gap-3">
+  @for(character of characters(); track $index) {
+    <character [character]="character"></character>
+  } @empty {
+      <div class="h-screen flex justify-center items-center"></div>
+  }
+</div>

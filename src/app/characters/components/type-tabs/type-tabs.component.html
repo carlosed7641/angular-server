@@ -1,0 +1,11 @@
+<div class="flex justify-center gap-2 mb-5">
+  @for (type of types(); track $index) {
+    <div class="tab"
+    (click)="onSelectType(type)"
+    [ngClass]="{
+      'selected-tab transition-all': currentType() === type
+    }">
+      {{type | titlecase}}
+    </div>
+  }
+</div>

@@ -1,0 +1,11 @@
+<div class="flex justify-center my-7 gap-2 font-bold items-center">
+  <div class="rotate-180 cursor-pointer" (click)="goToPage(pageNumber() - 1)" *ngIf="pageNumber() > 1">
+    <chevron />
+  </div>
+  <p>{{pageNumber()}}</p>
+  <span>of</span>
+  <p>{{totalPages()}}</p>
+  <div class="cursor-pointer" (click)="goToPage(pageNumber() + 1)" *ngIf="pageNumber() < totalPages()">
+    <chevron />
+  </div>
+</div>

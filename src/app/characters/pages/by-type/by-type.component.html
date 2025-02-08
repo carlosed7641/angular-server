@@ -1,0 +1,11 @@
+<page-info-character
+  [title]="title"
+  [total]="total()"
+/>
+<type-tabs [types]="typeValues" [currentType]="selectedTypeValue" (typeChange)="onSelectTab($event)" />
+<grid-characters [characters]="characters" />
+<pagination
+  [pageNumber]="pageNumber"
+  [totalPages]="totalPages()"
+  (pageChange)="goToPage($event)"
+/>
